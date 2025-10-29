@@ -1,3 +1,7 @@
+<h1>DEPRECATED</h1>
+
+This repository is no longer maintained. Please refer to @humansecurity/node-express-enforcer instead.
+
 [![Build Status](https://travis-ci.org/PerimeterX/perimeterx-node-express.svg?branch=master)](https://travis-ci.org/PerimeterX/perimeterx-node-express)
 [![Known Vulnerabilities](https://snyk.io/test/github/PerimeterX/perimeterx-node-express/badge.svg)](https://snyk.io/test/github/PerimeterX/perimeterx-node-express)
 
